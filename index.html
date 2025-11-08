@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+ 
+  <header>
+    <div class="calculate">
+      <div class="display" id="disp">0</div>
+      <div class="buttons">
+        <button class="oprtr" onclick="clr()">C</button>
+        <button class="oprtor" onclick="call('/')">÷</button>
+        <button class="oprtor" onclick="call('*')">x</button>
+        <button class="oprtor" onclick="call('%')">%</button>
+        <button onclick="call('7')">7</button>
+        <button onclick="call('8')">8</button>
+        <button onclick="call('9')">9</button>
+        <button class="oprtor" onclick="call('-')">-</button>
+        <button onclick="call('4')">4</button>
+        <button onclick="call('5')">5</button>
+        <button onclick="call('6')">6</button>
+        <button class="oprtor" onclick="call('+')">+</button>
+        <button onclick="call('3')">3</button>
+        <button onclick="call('2')">2</button>
+        <button onclick="call('1')">1</button>
+        <button class="oprtor" onclick="call('.')">.</button>
+        <button class="oprtr" onclick="del()"><i class="fa-solid fa-delete-left" style="color: #fcfcfc;"></i></button>
+        <button onclick="call('0')">0</button>
+        <button id="equal" onclick="calculate()">=</button>
+
+      </div>
+    </div>
+
+    <div class="hist" id="history">
+      <h2>Check History</h2>
+      <h3>Expression(fx)</h3>
+      <div id="list"></div>
+      <button class="btn" id="clrhistory">Clear History</button>
+    </div>
+  </header>
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>
