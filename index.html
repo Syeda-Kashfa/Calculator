@@ -22,6 +22,10 @@
         <button class="oprtor" onclick="call('/')">÷</button>
         <button class="oprtor" onclick="call('*')">x</button>
         <button class="oprtor" onclick="call('%')">%</button>
+        <button class="oprtor" onclick="square()">x<sup>2</sup></button>
+        <button class="oprtr" onclick="root()">√ </button>
+        <button class="oprtr" onclick="pi()">π</button>
+        <button class="oprtr" onclick="call(`^`)">^</button>
         <button onclick="call('7')">7</button>
         <button onclick="call('8')">8</button>
         <button onclick="call('9')">9</button>
@@ -42,10 +46,10 @@
     </div>
 
     <div class="hist" id="history">
-      <h2>Check History</h2>
+      <h2><i class="fas fa-history"></i>Check History</h2>
       <h3>Expression(fx)</h3>
       <div id="list"></div>
-      <button class="btn" id="clrhistory">Clear History</button>
+      <button class="btn" id="clrhistory"><i class="fa fa-trash"></i>Clear History</button>
     </div>
   </header>
 
